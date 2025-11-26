@@ -14,7 +14,7 @@ At the core, the development model is greatly inspired by existing models out th
 
 •	Hotfix branches
 
-<img width="1237" height="666" alt="image" src="https://github.com/user-attachments/assets/6194f658-d082-4b44-9912-e4436a9f236e" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/6194f658-d082-4b44-9912-e4436a9f236e" />
 
 ### Creating a feature branch 
 

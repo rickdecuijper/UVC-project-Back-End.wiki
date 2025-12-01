@@ -20,7 +20,7 @@ At the core, the development model is greatly inspired by existing models out th
 
 When starting work on a new feature, branch off from the develop branch.
 
-			$ git checkout -b myfeature develop
+			$ git checkout -b myfeature dev
       
 			Switched to a new branch "myfeature"
 
